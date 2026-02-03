@@ -1,0 +1,7 @@
+.user-card{
+    border: 1px solid lightgray;
+    padding: 10px;
+    border-radius: 18px;
+    width: fit-content;
+    margin-bottom: 10px;
+}
